@@ -1,0 +1,17 @@
+{
+    "entries": [
+        {
+            "email": "hundemama@gmail.com",
+            "password": "hundiwauwau",
+            "platform": "WordPress",
+            "username": "hundemama"
+        },
+        {
+            "email": "hundemama@gmail.com",
+            "password": "12345",
+            "platform": "Google",
+            "username": "benutzername"
+        }
+    ],
+    "name": "Hundetrainerin"
+}

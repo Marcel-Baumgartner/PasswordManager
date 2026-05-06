@@ -1,0 +1,17 @@
+{
+    "entries": [
+        {
+            "email": "hundeschule@gmail.com",
+            "password": "passwort",
+            "platform": "WordPress",
+            "username": "hundeschule xy"
+        },
+        {
+            "email": "hundeschule@gmail.com",
+            "password": "password",
+            "platform": "Google",
+            "username": "username"
+        }
+    ],
+    "name": "Hundeschule xy"
+}

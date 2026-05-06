@@ -1,0 +1,17 @@
+{
+    "entries": [
+        {
+            "email": "wauwau@web.de",
+            "password": "bello123",
+            "platform": "Google",
+            "username": "wauwauwau"
+        },
+        {
+            "email": "wauwau@web.de",
+            "password": "hundi",
+            "platform": "Instagram",
+            "username": "waui"
+        }
+    ],
+    "name": "Wauwau"
+}
