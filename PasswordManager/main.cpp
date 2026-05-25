@@ -1,31 +1,38 @@
 #include <SFML/Graphics.hpp>
 #include <imgui.h>
 #include <imgui-SFML.h>
+#include <sqlite3.h>
 #include <vector>
 
 #include "ui.h"
 #include "profile.h"
-#include "storage.h"
 #include "appview.h"
 #include "appstate.h"
+#include "design.h"
+#include "database.h"
+#include "helper.h"
 
 using namespace std;
 
 int main()
 {
     AppState appState;
-    loadAllProfiles(appState);
+    Database db;
 
-    sf::RenderWindow window(sf::VideoMode(800, 600), "Passwort Manager");
+    initDefaultDate(appState);
+
+    db.open("profiles.db");
+    db.loadAllProfiles(appState.profiles);
+
+    sf::RenderWindow window(sf::VideoMode(1280, 720), "Passwort Manager");
     window.setFramerateLimit(60);
 
     ImGui::SFML::Init(window);
 
-    ImGui::GetStyle().ScaleAllSizes(2.0f);
-
-    ImGuiIO& io = ImGui::GetIO();
-    io.FontDefault = io.Fonts->AddFontFromFileTTF("fonts/JackInput.ttf", 18.0f);
-    ImGui::SFML::UpdateFontTexture();
+    ImGui::CreateContext();
+	applyPinkTheme();
+	setScale(2.0f);
+    setFontSize(18.0f);
 
     sf::Clock deltaClock;
 
@@ -35,9 +42,7 @@ int main()
 
         ImGui::SFML::Update(window, deltaClock.restart());
 
-        // ImGui::ShowDemoWindow();
-
-        renderUI(appState);
+        renderUI(appState, db);
 
         window.clear();
         ImGui::SFML::Render(window);

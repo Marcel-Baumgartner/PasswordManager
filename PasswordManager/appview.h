@@ -1,8 +1,8 @@
 #pragma once
 
-enum class AppView {
-	ProfileList,
-	NewProfile,
-	Editor,
-	SingleProfile
+enum class ViewMode
+{
+    View,
+    Edit,
+    Create
 };
