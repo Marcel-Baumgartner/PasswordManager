@@ -37,13 +37,7 @@ This tool provides a simple way to:
 
 ### Entry Management
 
-* Store multiple entries per profile
-* Each entry includes:
-  * Platform
-  * Email
-  * Username
-  * Password
-    
+* Store multiple infos per profile
 * Add, edit, and delete entries dynamically
 
 ### Profile List
@@ -58,8 +52,7 @@ This tool provides a simple way to:
 
 ### Persistence
 
-* Data is stored locally in JSON files
-* Each profile is saved as a separate file
+* Data is stored locally in db file
 
 ---
 
@@ -68,7 +61,7 @@ This tool provides a simple way to:
 * C++
 * SFML
 * Dear ImGui
-* nlohmann/json
+* SQL
 
 ---
 
